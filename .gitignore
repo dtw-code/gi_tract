@@ -1,0 +1,23 @@
+# Datasets and archives
+data/
+datasets/
+*.zip
+*.tar.gz
+*.mp4
+
+# Training outputs and weights
+runs/
+*.pt
+*.onnx
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Local environment
+.env
+.DS_Store
+Thumbs.db
